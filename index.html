@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faith & Flow</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="page">
+
+    <header class="topbar">
+      <img src="logo.png" width="55px" alt="FAITH & FLOW" class="logo">
+      <nav class="links">
+        <a href="#problem">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+      <button class="join-btn" type="button" onclick="document.getElementById('nonprofit').scrollIntoView({behavior:'smooth'})">CONNECT WITH US</button>
+      <button class="burger" id="burger" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <div class="fullnav" id="fullnav">
+      <a href="#problem" class="nav-close">HOME</a>
+      <a href="#about" class="nav-close">ABOUT</a>
+      <a href="#contact" class="nav-close">CONTACT</a>
+      <a href="#nonprofit" class="fullnav-join nav-close">CONNECT WITH US</a>
+    </div>
+
+    <div class="bigvideo">
+      <video class="bgvid" autoplay muted loop playsinline>
+        <source src="https://res.cloudinary.com/dloviagux/video/upload/v1773949832/C5FD57CB-0257-4ECC-8FDF-8F90EFCFBBBA_1_i39n82.mp4" type="video/mp4">
+      </video>
+      <div class="shade-left"></div>
+      <div class="shade-top"></div>
+      <div class="shade-bottom"></div>
+      <div class="words">
+        <h1 class="big-title">
+          <span class="t1">SKATE&shy;BOARDING</span>
+          <span class="t2">CHANGED</span>
+          <span class="t3">MY LIFE.</span>
+        </h1>
+        <p class="tagline">FAITH & FLOW — JOHANNESBURG</p>
+        <p class="subtext">Many young people lack role models, safe spaces, and direction.<br>We give them a board, and so much more.</p>
+        <div class="buttons">
+          <button type="button" class="solid-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">JOIN THE SCHOOL</button>
+          <button type="button" class="ghost-btn" onclick="document.getElementById('problem').scrollIntoView({behavior:'smooth'})">OUR STORY ↓</button>
+        </div>
+      </div>
+      <div class="scrollthing">
+        <div class="scrollline"></div>
+        <span>SCROLL</span>
+      </div>
+    </div>
+
+    <section class="section dark" id="problem">
+      <div class="section-inner">
+        <div class="section-label">01 — THE PROBLEM</div>
+        <div class="img-text-grid">
+          <div class="img-text-content">
+            <h2 class="section-title">A GENERATION WITHOUT<br>AN ANCHOR.</h2>
+            <p class="section-text">Many young people today lack the foundations they need to thrive.</p>
+            <div class="pillars">
+              <div class="pillar"><span class="pillar-num">—</span><p>Positive role models</p></div>
+              <div class="pillar"><span class="pillar-num">—</span><p>Safe recreational spaces</p></div>
+              <div class="pillar"><span class="pillar-num">—</span><p>Mentorship and guidance</p></div>
+              <div class="pillar"><span class="pillar-num">—</span><p>Healthy communities</p></div>
+            </div>
+            <p class="section-quote">"Without these, many struggle with low confidence, negative influences, and a lack of direction."</p>
+          </div>
+          <div class="img-block hide-mobile">
+            <div class="img-placeholder">
+              <img src="https://res.cloudinary.com/dloviagux/image/upload/v1774008905/pexels-allan-mas-5369408_cj3zqq.jpg" alt="Youth in Johannesburg">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section mid" id="solution">
+      <div class="section-inner">
+        <div class="section-label">02 — OUR SOLUTION</div>
+        <h2 class="section-title">MORE THAN JUST SKATE LESSONS.</h2>
+        <p class="section-text wide-text">Our skateboarding school provides a safe, structured environment where young people aged 7–38 can grow physically and spiritually.</p>
+        <div class="four-grid">
+          <div class="card">
+            <div class="card-img-slot hide-mobile-slot">
+              <img src="https://res.cloudinary.com/dloviagux/image/upload/v1774008902/pexels-brett-sayles-2006010_nqd9qq.jpg" alt="Skate lessons">
+            </div>
+            <h3>SKATE</h3>
+            <p>Professional skateboarding lessons taught by experienced coaches.</p>
+          </div>
+          <div class="card">
+            <div class="card-img-slot hide-mobile-slot">
+              <img src="https://res.cloudinary.com/dloviagux/image/upload/v1774008900/pexels-luddmyla-2387327_ytpv8a.jpg" alt="Faith and mentorship">
+            </div>
+            <h3>FAITH</h3>
+            <p>Christian mentorship, discipleship, and strong moral grounding.</p>
+          </div>
+          <div class="card">
+            <div class="card-img-slot hide-mobile-slot">
+              <img src="https://res.cloudinary.com/dloviagux/image/upload/v1774008900/pexels-mariya-klyachko-1585911434-27733613_m4ky72.jpg" alt="Community">
+            </div>
+            <h3>COMMUNITY</h3>
+            <p>Positive role models and a family that lifts each other up.</p>
+          </div>
+          <div class="card">
+            <div class="card-img-slot hide-mobile-slot">
+              <img src="https://res.cloudinary.com/dloviagux/image/upload/v1774009135/pexels-budgeron-bach-5158237_hkm9sy.jpg" alt="Leadership">
+            </div>
+            <h3>GROW</h3>
+            <p>Life skills, discipline, and leadership development for the real world.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark" id="vision">
+      <div class="section-inner">
+        <div class="section-label">03 — OUR VISION</div>
+        <div class="vision-grid">
+          <div class="vision-text">
+            <h2 class="section-title">TO RAISE A GENERATION<br>OF SKATEBOARDERS<br>WHO ARE:</h2>
+            <div class="vision-list">
+              <span>SKILLED</span>
+              <span class="outline-word">DISCIPLINED</span>
+              <span>CONFIDENT</span>
+              <span class="outline-word">GROUNDED</span>
+              <span>LEADERS</span>
+            </div>
+          </div>
+          <div class="vision-photos hide-mobile">
+            <div class="img-placeholder tall">
+              <img src="https://res.cloudinary.com/dloviagux/image/upload/v1774009286/pexels-tevin-shuma-2158710729-36550483_qh1wdp.jpg" alt="Skater">
+            </div>
+            <div class="vision-small-grid">
+              <div class="img-placeholder">
+                <img src="https://res.cloudinary.com/dloviagux/image/upload/v1774009431/pexels-vinicius-da-paixao-892993-1802395_hdxrgt.jpg" alt="Community">
+              </div>
+              <div class="img-placeholder">
+                <img src="https://res.cloudinary.com/dloviagux/image/upload/v1774009434/pexels-italo-crespi-2169075-4430070_of9kbg.jpg" alt="Youth">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section mid" id="nonprofit">
+      <div class="section-inner">
+        <div class="section-label">04 — PARTNER WITH US</div>
+        <div class="img-text-grid reverse">
+          <div class="img-block hide-mobile">
+            <div class="img-placeholder tall">
+              <img src="https://res.cloudinary.com/dloviagux/image/upload/v1774009402/pexels-introspectivedsgn-5463089_cpew1u.jpg" alt="Partnership">
+            </div>
+          </div>
+          <div class="img-text-content">
+            <h2 class="section-title">YOUR SUPPORT<br>CHANGES LIVES.</h2>
+            <p class="section-text">As a Non-Profit Organisation, we rely on support from individuals, churches, and businesses who believe in what we're doing.</p>
+            <p class="section-text">Your support helps provide:</p>
+            <div class="pillars">
+              <div class="pillar"><span class="pillar-num">—</span><p>Skateboards and safety equipment</p></div>
+              <div class="pillar"><span class="pillar-num">—</span><p>Mentorship programs</p></div>
+              <div class="pillar"><span class="pillar-num">—</span><p>Outreach programs for underprivileged youth</p></div>
+              <div class="pillar"><span class="pillar-num">—</span><p>Safe skate spaces and training opportunities</p></div>
+            </div>
+            <a href="#contact" class="cta-link">GET IN TOUCH WITH US →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark" id="about">
+      <div class="section-inner">
+        <div class="section-label">05 — ABOUT</div>
+        <div class="about-grid">
+          <div class="about-text">
+            <h2 class="section-title">BUILT ON A BOARD,<br>DRIVEN BY PURPOSE.</h2>
+            <p class="section-text">Faith & Flow was founded by Casey-Lee, a skateboarder who saw firsthand how a board can build confidence, discipline, and real community and who wanted to give that to as many young people as possible.</p>
+            <p class="section-text">We operate out of Johannesburg and serve anyone between the ages of 7 and 38 who wants to learn, grow, and belong.</p>
+          </div>
+          <div class="about-photos hide-mobile">
+            <div class="img-placeholder">
+              <img src="https://res.cloudinary.com/dloviagux/image/upload/v1774009402/pexels-introspectivedsgn-5463089_cpew1u.jpg" alt="Casey-Lee">
+            </div>
+            <div class="img-placeholder">
+              <img src="https://res.cloudinary.com/dloviagux/image/upload/v1774009435/pexels-brett-sayles-1996967_xlvfv1.jpg" alt="Team">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-inner">
+        <div class="section-label centered-label">06 — CONTACT</div>
+        <h2 class="section-title big-center">LET'S TALK.</h2>
+        <p class="section-text center-text">Reach out to us directly, we'd love to hear from you.</p>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <span class="contact-label">EMAIL</span>
+            <a href="mailto:faithandflowsk8boards@gmail.com">faithandflowsk8boards@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">WHATSAPP</span>
+            <a href="tel:0740395900">074 039 5900</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">PHONE</span>
+            <a href="tel:0816009847">081 600 9847</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">CONTACT PERSON</span>
+            <span>Casey-Lee</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">LOCATION</span>
+            <span>Johannesburg, South Africa</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">INSTAGRAM</span>
+            <a href="#">@faithandflow</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <img src="logo.png" width="44px" alt="Faith & Flow">
+      <p>© 2025 Faith & Flow — Johannesburg. All rights kinda reserved.</p>
+      <div class="footer-links">
+        <a href="#problem">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
